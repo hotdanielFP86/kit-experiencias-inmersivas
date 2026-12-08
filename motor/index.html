@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- construir.py reemplaza este bloque con el título, la descripción y la imagen para compartir de proyecto.json -->
+<!--META--><title>Experiencia inmersiva</title><!--/META-->
+<meta name="theme-color" content="#0C0D0F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand liq" id="marca" href="#"></a>
+  <nav class="escenas" id="menu" aria-label="Secciones"></nav>
+  <button class="navbtn liq" id="navBtn" type="button" aria-expanded="false" aria-label="Abrir menú"><span id="navCur"></span><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l5-5 5 5"/></svg></button>
+  <button class="cta" id="openLead" type="button" data-lead>Agendar visita</button>
+</header>
+
+<main id="escenas"></main>
+
+<dialog id="gal" aria-label="Galería">
+  <div class="gwrap"><img id="galImg" alt="">
+    <div class="gbar"><b id="galT" style="font-weight:500"></b><span id="galC" class="tenue sm"></span><span style="margin-left:auto"></span>
+      <button class="btn" id="galP" type="button" aria-label="Anterior">←</button><button class="btn" id="galN" type="button" aria-label="Siguiente">→</button><button class="btn" id="galX" type="button">Cerrar</button></div></div>
+</dialog>
+
+<dialog id="lead" class="vidrio">
+  <form id="leadForm">
+    <p class="kicker" id="lfK">Agenda tu visita</p>
+    <h2 id="lfH">Conócelo en persona</h2>
+    <label class="sm" for="lfName">Nombre<input id="lfName" required autocomplete="name"></label>
+    <label class="sm" for="lfContact">Teléfono o correo<input id="lfContact" required></label>
+    <label class="sm" for="lfInt">Me interesa<textarea id="lfInt" rows="3"></textarea></label>
+    <p id="lfMsg" class="sm"></p>
+    <div class="row"><button class="btn solid" type="submit">Enviar solicitud</button><button class="btn" type="button" id="lfClose">Cerrar</button></div>
+  </form>
+</dialog>
+
+<noscript><p style="padding:24px">Esta experiencia necesita JavaScript.</p></noscript>
+<script src="motor.js"></script>
+</body>
+</html>
